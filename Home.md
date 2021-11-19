@@ -1,1 +1,1 @@
-Welcome to the CraftyMP wiki!
+Documentation on more in-depth information about the server
