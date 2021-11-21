@@ -17,7 +17,7 @@ Building boundaries:
 * Floating builds should be kept small and are generally discouraged. Do not build above an existing build without permission. 
 * Builds should be visible from the surface. Mostly underground builds may be removed. Do not build underneath an existing build without permission. 
 Clean ups:
-* Shops that miss multiple activity checkers, are infrequently or poorly stocked or otherwise infrequently used, or otherwise violate the guidelines above are subject to the removal process. 
+* Shops that miss multiple activity checkers, are infrequently or poorly stocked or are otherwise infrequently used, or violate the guidelines above are subject to the removal process. 
 * In addition to the above, any shop may be subject to the removal process, at staff's discretion. 
 * In general, the Staff will speak to the owner of the shop first, either to request changes, or to warn before the shop is removed. 
 * If the owner cannot be reached or does not act after a warning is issued, the Staff may remove the shop and collect its materials. The materials are stored in a chest in the same location, and are preserved for 2 weeks for the owner to collect them. 
