@@ -12,3 +12,4 @@ For automatic farms in general (private or public), it'd be best practice to:
 Bunched Up Mobs
 * Having animal farms is fine of course, but please make sure the mobs are not bunched up in small areas or even 1x1 holes or water streams, because mobs bumping into each other is also notoriously terrible for server performance! Please do the server and community a favour by culling them to as few animals as possible, and just breeding them back up whenever needed. 
 * Same goes for killing chambers: Bunched up minecarts are bad news, as well as hostile mobs bunched up for a prolongued amount of time. For longer AFK sessions, please make sure to use wither roses or something alike to kill mobs as efficiently as possible, and prevent them from bunching up. 
+Thank you everyone especially pepoeke.
